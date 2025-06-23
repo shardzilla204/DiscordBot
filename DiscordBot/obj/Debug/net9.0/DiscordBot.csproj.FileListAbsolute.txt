@@ -38,3 +38,4 @@ c:\Projects\Code\Discord\DiscordBotC#\DiscordBot\obj\Debug\net9.0\DiscordBot.gen
 c:\Projects\Code\Discord\DiscordBotC#\DiscordBot\obj\Debug\net9.0\ref\DiscordBot.dll
 c:\Projects\Code\Discord\DiscordBotC#\DiscordBot\bin\Debug\net9.0\DotNetEnv.dll
 c:\Projects\Code\Discord\DiscordBotC#\DiscordBot\bin\Debug\net9.0\Sprache.dll
+c:\Projects\Code\Discord\DiscordBotC#\DiscordBot\obj\Debug\net9.0\DiscordBot.sourcelink.json
