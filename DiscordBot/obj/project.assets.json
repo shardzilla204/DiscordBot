@@ -65,6 +65,25 @@
           }
         }
       },
+      "DSharpPlus.Commands/5.0.0-nightly-02525": {
+        "type": "package",
+        "dependencies": {
+          "DSharpPlus": "5.0.0-nightly-02525",
+          "Microsoft.Extensions.Logging": "9.0.4",
+          "Raffinert.FuzzySharp": "2.0.3",
+          "Ulid": "1.3.4"
+        },
+        "compile": {
+          "lib/net9.0/DSharpPlus.Commands.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net9.0/DSharpPlus.Commands.dll": {
+            "related": ".xml"
+          }
+        }
+      },
       "Microsoft.Extensions.Caching.Abstractions/9.0.4": {
         "type": "package",
         "dependencies": {
@@ -481,6 +500,15 @@
           "lib/net8.0/Polly.Core.dll": {
             "related": ".pdb;.xml"
           }
+        }
+      },
+      "Raffinert.FuzzySharp/2.0.3": {
+        "type": "package",
+        "compile": {
+          "lib/net8.0/Raffinert.FuzzySharp.dll": {}
+        },
+        "runtime": {
+          "lib/net8.0/Raffinert.FuzzySharp.dll": {}
         }
       },
       "runtime.debian.8-x64.runtime.native.System.Security.Cryptography.OpenSsl/4.3.2": {
@@ -1801,6 +1829,22 @@
         "lib/net9.0/DSharpPlus.xml"
       ]
     },
+    "DSharpPlus.Commands/5.0.0-nightly-02525": {
+      "sha512": "uYsKQ9kQiOa2O242nMLaRgQZxgUee1OQ+BsXjuFYhd9t3zLrUDWjwOVfcoIfVRntNaSdzQatwWzX51phHJQCuw==",
+      "type": "package",
+      "path": "dsharpplus.commands/5.0.0-nightly-02525",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "LICENSE",
+        "README.md",
+        "dsharpplus.commands.5.0.0-nightly-02525.nupkg.sha512",
+        "dsharpplus.commands.nuspec",
+        "dsharpplus.png",
+        "lib/net9.0/DSharpPlus.Commands.dll",
+        "lib/net9.0/DSharpPlus.Commands.xml"
+      ]
+    },
     "Microsoft.Extensions.Caching.Abstractions/9.0.4": {
       "sha512": "imcZ5BGhBw5mNsWLepBbqqumWaFe0GtvyCvne2/2wsDIBRa2+Lhx4cU/pKt/4BwOizzUEOls2k1eOJQXHGMalg==",
       "type": "package",
@@ -2452,6 +2496,28 @@
         "package-readme.md",
         "polly.core.8.5.2.nupkg.sha512",
         "polly.core.nuspec"
+      ]
+    },
+    "Raffinert.FuzzySharp/2.0.3": {
+      "sha512": "Iv5o7JZHbRlyd8UvzD6vev3Q1Q+xldtyc+aZ5G8UIY2x/aFZ1qHNHRuGJhrnUu4CjoLW8LOUBMGaau/qEptN5Q==",
+      "type": "package",
+      "path": "raffinert.fuzzysharp/2.0.3",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "README.md",
+        "lib/net45/Raffinert.FuzzySharp.dll",
+        "lib/net46/Raffinert.FuzzySharp.dll",
+        "lib/net461/Raffinert.FuzzySharp.dll",
+        "lib/net472/Raffinert.FuzzySharp.dll",
+        "lib/net48/Raffinert.FuzzySharp.dll",
+        "lib/net6.0/Raffinert.FuzzySharp.dll",
+        "lib/net8.0/Raffinert.FuzzySharp.dll",
+        "lib/netcoreapp3.1/Raffinert.FuzzySharp.dll",
+        "lib/netstandard2.0/Raffinert.FuzzySharp.dll",
+        "lib/netstandard2.1/Raffinert.FuzzySharp.dll",
+        "raffinert.fuzzysharp.2.0.3.nupkg.sha512",
+        "raffinert.fuzzysharp.nuspec"
       ]
     },
     "runtime.debian.8-x64.runtime.native.System.Security.Cryptography.OpenSsl/4.3.2": {
@@ -5667,6 +5733,7 @@
   "projectFileDependencyGroups": {
     "net9.0": [
       "DSharpPlus >= 5.0.0-nightly-02525",
+      "DSharpPlus.Commands >= 5.0.0-nightly-02525",
       "DotNetEnv >= 3.1.1",
       "dotenv.net >= 3.2.1"
     ]
@@ -5715,6 +5782,10 @@
         "targetAlias": "net9.0",
         "dependencies": {
           "DSharpPlus": {
+            "target": "Package",
+            "version": "[5.0.0-nightly-02525, )"
+          },
+          "DSharpPlus.Commands": {
             "target": "Package",
             "version": "[5.0.0-nightly-02525, )"
           },

@@ -1,73 +1,63 @@
-﻿using System;
-using System.Threading.Tasks;
-using DSharpPlus;
+﻿using DSharpPlus;
+using DSharpPlus.Entities;
+using DSharpPlus.Commands;
 using DotNetEnv;
+using DSharpPlus.Commands.Processors.TextCommands;
+using DSharpPlus.Commands.Processors.TextCommands.Parsing;
 
 namespace DiscordBot
 {
     class Program
     {
-        private static string _prefix = "!";
-        private static string[] _commands = ["suit", "collect"];
-
         static async Task Main(string[] args)
         {
             try
             {
-
                 Env.TraversePath().Load();
 
-                string? token = Environment.GetEnvironmentVariable("DISCORD_TOKEN");
-                if (token == null) throw new NullReferenceException();
+                string? discordToken = Environment.GetEnvironmentVariable("DISCORD_TOKEN");
+                if (string.IsNullOrWhiteSpace(discordToken)) throw new NullReferenceException();
 
-                DiscordClientBuilder builder = DiscordClientBuilder.CreateDefault(token, DiscordIntents.AllUnprivileged | DiscordIntents.MessageContents);
+                DiscordClientBuilder builder = DiscordClientBuilder.CreateDefault(discordToken, DiscordIntents.AllUnprivileged | DiscordIntents.MessageContents);
+                builder.UseCommands((IServiceProvider serviceProvider, CommandsExtension extension) =>
+                {
+                    extension.AddCommands([typeof(Commands)]);
 
-                builder.ConfigureEventHandlers
-                (
-                    eventBuilder => eventBuilder.HandleMessageCreated(async (discordClient, eventArgs) =>
+                    TextCommandProcessor textCommandProcessor = new(new()
                     {
-                        string messageContent = eventArgs.Message.Content.ToLower();
-                        if (!HasPrefix(messageContent))
-                        {
-                            Console.Error.WriteLine($"Message Doesn't Have Prefix ({_prefix})");
-                            return;
-                        }
+                        PrefixResolver = new DefaultPrefixResolver(true, "!", "?", "&").ResolvePrefixAsync,
+                    });
+                    extension.AddProcessor(textCommandProcessor);
+                });
 
-                        string command = messageContent.Replace("!", "");
-                        if (!HasCommand(command))
-                        {
-                            Console.Error.WriteLine($"Command ({command}) Does Not Exist");
-                            return;
-                        }
+                DiscordClient client = builder.Build();
+            
+                // We can specify a status for our bot. Let's set it to "playing" and set the activity to "with fire".
+                DiscordActivity status = new(GetRandomStatus(), DiscordActivityType.Playing);
 
-                        if (command.StartsWith("suit"))
-                        {
-                            await eventArgs.Message.RespondAsync("suit time");
-                        }
-                    })
-                );
-
-                await builder.ConnectAsync();
+                // Now we connect and log in.
+                await client.ConnectAsync(status, DiscordUserStatus.DoNotDisturb);
                 await Task.Delay(-1);
+
+                Console.WriteLine("Discord Bot Is Now Connected");
             }
             catch (NullReferenceException)
             {
-                Console.Error.WriteLine("Token Is Null");
+                Console.WriteLine("Error: Discord Token Not Found");
+                Environment.Exit(1);
             }
         }
 
-        private static bool HasPrefix(string messageContent)
+        private static string GetRandomStatus()
         {
-            return messageContent.StartsWith(_prefix);
-        }
-
-        private static bool HasCommand(string targetCommand)
-        {
-            foreach (string command in _commands)
+            List<string> statuses = new List<string>()
             {
-                if (command.ToLower() == targetCommand) return true;
-            }
-            return false;
+                "With My Pickle",
+                "osu!"
+            };
+            Random random = new Random();
+            int randomIndex = random.Next(0, statuses.Count - 1);
+            return statuses[randomIndex];
         }
     }
 }
