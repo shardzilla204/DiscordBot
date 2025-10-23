@@ -1,0 +1,137 @@
+{
+    "Kuuga":
+    {
+        "Name": "Kamen Rider Kuuga",
+        "Thumbnail": "https://static.wikia.nocookie.net/kamenrider/images/b/b1/Kamen_Rider_Kuuga_Logo.png/revision/latest?cb=20180807133234"
+    },
+    "Agito":
+    {
+        "Name": "Kamen Rider Agito",
+        "Thumbnail": "https://static.wikia.nocookie.net/kamenrider/images/7/7d/Kamen_Rider_Agito_Logo.png/revision/latest/scale-to-width-down/268?cb=20180807133350"
+    },
+    "Ryuki":
+    {
+        "Name": "Kamen Rider Ryuki",
+        "Thumbnail": "https://static.wikia.nocookie.net/kamenrider/images/5/54/Kamen_Rider_Ryuki_Logo.png/revision/latest/scale-to-width-down/267?cb=20180807133526"
+    },
+    "555":
+    {
+        "Name": "Kamen Rider 555 (Faiz)",
+        "Thumbnail": "https://static.wikia.nocookie.net/kamenrider/images/3/37/Kamen_Rider_555_Logo.png/revision/latest/scale-to-width-down/1000?cb=20180807133612"
+    },
+    "Blade":
+    {
+        "Name": "Kamen Rider Blade",
+        "Thumbnail": "https://static.wikia.nocookie.net/kamenrider/images/2/29/Kamen_Rider_Blade_Logo.png/revision/latest?cb=20180807133814"
+    },
+    "Hibiki":
+    {
+        "Name": "Kamen Rider Hibiki",
+        "Thumbnail": "https://static.wikia.nocookie.net/kamenrider/images/b/b6/Kamen_Rider_Hibiki_Logo_%28Alternate%29.png/revision/latest/scale-to-width-down/1000?cb=20240821110340"
+    },
+    "Kabuto":
+    {
+        "Name": "Kamen Rider Kabuto",
+        "Thumbnail": "https://static.wikia.nocookie.net/kamenrider/images/a/ae/Kamen_Rider_Kabuto_Logo.png/revision/latest/scale-to-width-down/1000?cb=20180807133912"
+    },
+    "DenO":
+    {
+        "Name": "Kamen Rider Den-O",
+        "Thumbnail": "https://static.wikia.nocookie.net/kamenrider/images/c/c8/Kamen_Rider_Den-O_Logo.png/revision/latest/scale-to-width-down/268?cb=20180807134113"
+    },
+    "Kiva": 
+    {
+        "Name": "Kamen Rider Kiva",
+        "Thumbnail": "https://static.wikia.nocookie.net/kamenrider/images/8/81/Kamen_Rider_Kiva_Logo.png/revision/latest/scale-to-width-down/1000?cb=20180807134128"
+    },
+    "Decade": 
+    {
+        "Name": "Kamen Rider Decade",
+        "Thumbnail": "https://static.wikia.nocookie.net/kamenrider/images/0/09/Kamen_Rider_Decade_Logo.png/revision/latest/scale-to-width-down/268?cb=20180807134206"
+    },
+    "W": 
+    {
+        "Name": "Kamen Rider W",
+        "Thumbnail": "https://static.wikia.nocookie.net/kamenrider/images/2/2b/Kamen_Rider_W_Logo.png/revision/latest/scale-to-width-down/268?cb=20180807134536"
+    },
+    "OOO": 
+    {
+        "Name": "Kamen Rider OOO",
+        "Thumbnail": "https://static.wikia.nocookie.net/kamenrider/images/0/03/Kamen_Rider_OOO_Logo.png/revision/latest/scale-to-width-down/267?cb=20240829170919"
+    },
+    "Fourze": 
+    {
+        "Name": "Kamen Rider Fourze",
+        "Thumbnail": "https://static.wikia.nocookie.net/kamenrider/images/e/e7/Kamen_Rider_Fourze_Logo.png/revision/latest/scale-to-width-down/1000?cb=20250405092304"
+    },
+    "Wizard": 
+    {
+        "Name": "Kamen Rider Wizard",
+        "Thumbnail": "https://static.wikia.nocookie.net/kamenrider/images/b/b6/Kamen_Rider_Wizard_Logo.png/revision/latest/scale-to-width-down/268?cb=20240901171528"
+    },
+    "Gaim": 
+    {
+        "Name": "Kamen Rider Gaim",
+        "Thumbnail": "https://static.wikia.nocookie.net/kamenrider/images/9/9f/Kamen_Rider_Gaim_Logo.png/revision/latest/scale-to-width-down/268?cb=20240828150051"
+    },
+    "Drive": 
+    {
+        "Name": "Kamen Rider Drive",
+        "Thumbnail": "https://static.wikia.nocookie.net/kamenrider/images/b/ba/Kamen_Rider_Drive_Logo.png/revision/latest/scale-to-width-down/268?cb=20240831164852"
+    },
+    "Ghost": 
+    {
+        "Name": "Kamen Rider Ghost",
+        "Thumbnail": "https://static.wikia.nocookie.net/kamenrider/images/1/1e/Kamen_Rider_Ghost_Logo.png/revision/latest/scale-to-width-down/268?cb=20180807134740"
+    },
+    "Ex-Aid": 
+    {
+        "Name": "Kamen Rider Ex-Aid",
+        "Thumbnail": "https://static.wikia.nocookie.net/kamenrider/images/b/be/Kamen_Rider_Ex-Aid_Logo.png/revision/latest/scale-to-width-down/1000?cb=20180807134817"
+    },
+    "Build": 
+    {
+        "Name": "Kamen Rider Build",
+        "Thumbnail": "https://static.wikia.nocookie.net/kamenrider/images/3/31/Kamen_Rider_Build_Logo.png/revision/latest/scale-to-width-down/268?cb=20180807134842"
+    },
+    "ZiO": 
+    {
+        "Name": "Kamen Rider Zi-O",
+        "Thumbnail": "https://static.wikia.nocookie.net/kamenrider/images/e/ee/Kamen_Rider_Zi-O_Logo.png/revision/latest/scale-to-width-down/268?cb=20180807134901"
+    },
+    "ZeroOne": 
+    {
+        "Name": "Kamen Rider Zero-One",
+        "Thumbnail": "https://static.wikia.nocookie.net/kamenrider/images/5/5f/Kamen_Rider_Zero-One_Logo.png/revision/latest?cb=20190717163041"
+    },
+    "Saber": 
+    {
+        "Name": "Kamen Rider Saber",
+        "Thumbnail": "https://static.wikia.nocookie.net/kamenrider/images/b/b7/Kamen_Rider_Saber_Logo.png/revision/latest/scale-to-width-down/268?cb=20210623194024"
+    },
+    "Revice": 
+    {
+        "Name": "Kamen Rider Revice",
+        "Thumbnail": "https://static.wikia.nocookie.net/kamenrider/images/8/8d/Kamen_Rider_Revice_Logo.png/revision/latest/scale-to-width-down/267?cb=20211202032346"
+    },
+    "Geats": 
+    {
+        "Name": "Kamen Rider Geats",
+        "Thumbnail": "https://static.wikia.nocookie.net/kamenrider/images/a/a8/Kamen_Rider_Geats_Logo.png/revision/latest?cb=20220731065820"
+    },
+    "Gotchard": 
+    {
+        "Name": "Kamen Rider Gotchard",
+        "Thumbnail": "https://static.wikia.nocookie.net/kamenrider/images/5/5e/Kamen_Rider_Gotchard_Logo.png/revision/latest?cb=20230720220609"
+    },
+    "Gavv": 
+    {
+        "Name": "Kamen Rider Gavv",
+        "Thumbnail": "https://static.wikia.nocookie.net/kamenrider/images/f/f8/Kamen_Rider_Gavv_Logo.png/revision/latest?cb=20240630225129"
+    },
+    "Zeztz": 
+    {
+        "Name": "Kamen Rider Zeztz",
+        "Thumbnail": "https://static.wikia.nocookie.net/kamenrider/images/e/e6/Kamen_Rider_Zeztz_Logo.png/revision/latest?cb=20250904012539"
+    }
+}

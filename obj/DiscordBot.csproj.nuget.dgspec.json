@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "c:\\Projects\\Code\\Discord\\DiscordBotC#\\DiscordBot\\DiscordBot.csproj": {}
+    "D:\\Code\\Discord\\DiscordBotC#\\DiscordBot.csproj": {}
   },
   "projects": {
-    "c:\\Projects\\Code\\Discord\\DiscordBotC#\\DiscordBot\\DiscordBot.csproj": {
+    "D:\\Code\\Discord\\DiscordBotC#\\DiscordBot.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "c:\\Projects\\Code\\Discord\\DiscordBotC#\\DiscordBot\\DiscordBot.csproj",
+        "projectUniqueName": "D:\\Code\\Discord\\DiscordBotC#\\DiscordBot.csproj",
         "projectName": "DiscordBot",
-        "projectPath": "c:\\Projects\\Code\\Discord\\DiscordBotC#\\DiscordBot\\DiscordBot.csproj",
+        "projectPath": "D:\\Code\\Discord\\DiscordBotC#\\DiscordBot.csproj",
         "packagesPath": "C:\\Users\\Brandon Bui\\.nuget\\packages\\",
-        "outputPath": "c:\\Projects\\Code\\Discord\\DiscordBotC#\\DiscordBot\\obj\\",
+        "outputPath": "D:\\Code\\Discord\\DiscordBotC#\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\Brandon Bui\\AppData\\Roaming\\NuGet\\NuGet.Config"
@@ -77,7 +77,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.301/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.306/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

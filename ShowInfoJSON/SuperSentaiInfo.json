@@ -1,0 +1,182 @@
+{
+    "Turboranger":
+    {
+        "Name": "Kousoku Sentai Turboranger",
+        "Thumbnail": "https://static.wikia.nocookie.net/powerrangers/images/5/56/Turboranger_Logo.png/revision/latest?cb=20241126082924"
+    },
+    "Fiveman":
+    {
+        "Name": "Chikyu Sentai Fiveman",
+        "Thumbnail": "https://static.wikia.nocookie.net/powerrangers/images/2/28/Fiveman_Logo.png/revision/latest?cb=20241120043239"
+    },
+    "Jetman":
+    {
+        "Name": "Chojin Sentai Jetman",
+        "Thumbnail": "https://static.wikia.nocookie.net/powerrangers/images/2/2b/Jetman_Logo.png/revision/latest?cb=20240912042302"
+    },
+    "Zyuranger":
+    {
+        "Name": "Kyoryu Sentai Zyuranger",
+        "Thumbnail": "https://static.wikia.nocookie.net/powerrangers/images/6/6b/Zyuranger_Logo.png/revision/latest?cb=20220221154640"
+    },
+    "Dairanger":
+    {
+        "Name": "Gosei Sentai Dairanger",
+        "Thumbnail": "https://static.wikia.nocookie.net/powerrangers/images/f/f3/Dairanger_Logo.png/revision/latest?cb=20241120043243"
+    },
+    "Kakuranger":
+    {
+        "Name": "Ninja Sentai Kakuranger",
+        "Thumbnail": "https://static.wikia.nocookie.net/powerrangers/images/4/43/Kakuranger_Logo.png/revision/latest?cb=20241120043246"
+    },
+    "Ohranger":
+    {
+        "Name": "Choriki Sentai Ohranger",
+        "Thumbnail": "https://static.wikia.nocookie.net/powerrangers/images/8/88/Ohranger_Logo.png/revision/latest?cb=20250304010734"
+    },
+    "Megaranger":
+    {
+        "Name": "Denji Sentai Megaranger",
+        "Thumbnail": "https://static.wikia.nocookie.net/powerrangers/images/5/5f/Megaranger_Logo.png/revision/latest?cb=20241120043250"
+    },
+    "Gingaman":
+    {
+        "Name": "Seiju Sentai Gingaman",
+        "Thumbnail": "https://static.wikia.nocookie.net/powerrangers/images/4/4e/Gingaman_Logo.png/revision/latest?cb=20241114203927"
+    },
+    "GoGoFive":
+    {
+        "Name": "Kyukyu Sentai GoGoFive",
+        "Thumbnail": "https://static.wikia.nocookie.net/powerrangers/images/d/d8/GoGoFive_Logo.png/revision/latest?cb=20241113133829"
+    },
+    "Timeranger":
+    {
+        "Name": "Mirai Sentai Timeranger",
+        "Thumbnail": "https://static.wikia.nocookie.net/powerrangers/images/2/20/Timeranger_Logo.png/revision/latest?cb=20241120043252"
+    },
+    "Gaoranger":
+    {
+        "Name": "Hyakuju Sentai Gaoranger",
+        "Thumbnail": "https://static.wikia.nocookie.net/powerrangers/images/6/60/Gaoranger_Logo.png/revision/latest?cb=20241119123924"
+    },
+    "Hurricaneger":
+    {
+        "Name": "Ninpu Sentai Hurricaneger",
+        "Thumbnail": "https://static.wikia.nocookie.net/powerrangers/images/2/2d/Hurricanger_Logo.png/revision/latest?cb=20241120093405"
+    },
+    "Abaranger":
+    {
+        "Name": "Bakuryu Sentai Abaranger",
+        "Thumbnail": "https://static.wikia.nocookie.net/powerrangers/images/1/1c/Abaranger_Logo.png/revision/latest?cb=20241113001048"
+    },
+    "Dekaranger":
+    {
+        "Name": "Tokuso Sentai Dekaranger",
+        "Thumbnail": "https://static.wikia.nocookie.net/powerrangers/images/6/63/Dekaranger_Logo.png/revision/latest?cb=20241113004148"
+    },
+    "Magiranger":
+    {
+        "Name": "Mahou Sentai Magiranger",
+        "Thumbnail": "https://static.wikia.nocookie.net/powerrangers/images/9/90/Magiranger_Logo.png/revision/latest/scale-to-width-down/1000?cb=20241113133827"
+    },
+    "Boukenger":
+    {
+        "Name": "GoGo Sentai Boukenger",
+        "Thumbnail": "https://static.wikia.nocookie.net/powerrangers/images/2/20/Boukenger_Logo.png/revision/latest?cb=20241112014519"
+    },
+    "Gekiranger":
+    {
+        "Name": "Juken Sentai Gekiranger",
+        "Thumbnail": "https://static.wikia.nocookie.net/powerrangers/images/d/d6/Gekiranger_Logo.png/revision/latest?cb=20241113001046"
+    },
+    "GoOnger":
+    {
+        "Name": "Engine Sentai Go-Onger",
+        "Thumbnail": "https://static.wikia.nocookie.net/powerrangers/images/8/85/Go-Onger_Logo.png/revision/latest?cb=20241120043301"
+    },
+    "Shinkenger":
+    {
+        "Name": "Samurai Sentai Shinkenger",
+        "Thumbnail": "https://static.wikia.nocookie.net/powerrangers/images/0/05/Shinkenger_Logo.png/revision/latest?cb=20241113001044"
+    },
+    "Goseiger":
+    {
+        "Name": "Tensou Sentai Goseiger",
+        "Thumbnail": "https://static.wikia.nocookie.net/powerrangers/images/f/f1/Goseiger_Logo.png/revision/latest?cb=20241120213819"
+    },
+    "Gokaiger":
+    {
+        "Name": "Kaizoku Sentai Gokaiger",
+        "Thumbnail": "https://static.wikia.nocookie.net/powerrangers/images/3/34/Gokaiger_Logo.png/revision/latest?cb=20141206194912"
+    },
+    "GoBusters":
+    {
+        "Name": "Tokumei Sentai Go-Busters",
+        "Thumbnail": "https://static.wikia.nocookie.net/powerrangers/images/d/db/Go-Busters_Logo.png/revision/latest?cb=20191108022146"
+    },
+    "Kyoryuger":
+    {
+        "Name": "Zyuden Sentai Kyoryuger",
+        "Thumbnail": "https://static.wikia.nocookie.net/powerrangers/images/2/21/Kyoryuger_Logo.png/revision/latest?cb=20241110091938"
+    },
+    "ToQger":
+    {
+        "Name": "Ressha Sentai ToQger",
+        "Thumbnail": "https://static.wikia.nocookie.net/powerrangers/images/3/33/ToQger_Logo.png/revision/latest?cb=20241110090910"
+    },
+    "Ninninger":
+    {
+        "Name": "Shuriken Sentai Ninninger",
+        "Thumbnail": "https://static.wikia.nocookie.net/powerrangers/images/c/cf/Ninninger_Logo.png/revision/latest?cb=20250115025605"
+    },
+    "Zyuohger":
+    {
+        "Name": "Doubutsu Sentai Zyuohger",
+        "Thumbnail": "https://static.wikia.nocookie.net/powerrangers/images/c/ce/Zyuohger_Logo.png/revision/latest?cb=20250115024522"
+    },
+    "Kyuranger":
+    {
+        "Name": "Uchu Sentai Kyuranger",
+        "Thumbnail": "https://static.wikia.nocookie.net/powerrangers/images/1/16/Kyuranger_Logo.png/revision/latest?cb=20250115024519"
+    },
+    "LupinrangerPatranger":
+    {
+        "Name": "Kaitou Sentai Lupinranger VS Keisatsu Sentai Patranger",
+        "Thumbnail": "https://static.wikia.nocookie.net/powerrangers/images/d/df/Lupinranger_VS_Patranger_Logo.png/revision/latest?cb=20241110083914"
+    },
+    "Ryusoulger":
+    {
+        "Name": "Kishiryu Sentai Ryusoulger",
+        "Thumbnail": "https://static.wikia.nocookie.net/powerrangers/images/5/59/Ryusoulger_Logo.png/revision/latest?cb=20230328161231"
+    },
+    "Kiramager":
+    {
+        "Name": "Mashin Sentai Kiramager",
+        "Thumbnail": "https://static.wikia.nocookie.net/powerrangers/images/b/b0/Kiramager_Logo.png/revision/latest/scale-to-width-down/1000?cb=20250115111159"
+    },
+    "Zenkaiger":
+    {
+        "Name": "Kikai Sentai Zenkaiger",
+        "Thumbnail": "https://static.wikia.nocookie.net/powerrangers/images/3/31/Zenkaiger_Logo.png/revision/latest/scale-to-width-down/1000?cb=20240914075814"
+    },
+    "Donbrothers":
+    {
+        "Name": "Avataro Sentai Donbrothers",
+        "Thumbnail": "https://static.wikia.nocookie.net/powerrangers/images/8/8c/Donbrothers_Logo.png/revision/latest/scale-to-width-down/1000?cb=20250115105226"
+    },
+    "KingOhger":
+    {
+        "Name": "Ohsama Sentai King-Ohger",
+        "Thumbnail": "https://static.wikia.nocookie.net/powerrangers/images/e/eb/King-Ohger_Logo.png/revision/latest?cb=20240307012345"
+    },
+    "Boonboomger":
+    {
+        "Name": "Bakuage Sentai Boonboomger",
+        "Thumbnail": "https://static.wikia.nocookie.net/powerrangers/images/c/c0/Boonboomger_Logo.png/revision/latest?cb=20240218014339"
+    },
+    "Gozyuger":
+    {
+        "Name": "No.1 Sentai Gozyuger",
+        "Thumbnail": "https://static.wikia.nocookie.net/powerrangers/images/3/3a/Gozyuger_Logo.png/revision/latest/scale-to-width-down/1000?cb=20250626200356"
+    }
+}
