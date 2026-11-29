@@ -110,8 +110,8 @@ public class Commands
     private static string _ImageUrlKey = "ImageUrl";
     private static string _FirstAppearanceKey = "FirstAppearance";
 
-    private static Enum _Show = SuperSentai.Gingaman;
-    private static string _Number = "405";
+    private static Enum _Show = SuperSentai.Jetman;
+    private static string _Number = "406";
     private static List<Dictionary<string, string>> _Suits = new List<Dictionary<string, string>>()
     {
         new Dictionary<string, string>()
