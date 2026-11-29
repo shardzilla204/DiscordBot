@@ -52,8 +52,12 @@ namespace DiscordBot
         {
             List<string> statuses = new List<string>()
             {
-                "With My Pickle",
-                "osu!"
+                "Playing Pickle Clicker",
+                "Playing osu!",
+                "Eating peanut noodles",
+                "Finding the One Piece",
+                "Currently inside your walls",
+                "Watching Anime"
             };
             Random random = new Random();
             int randomIndex = random.Next(0, statuses.Count - 1);
