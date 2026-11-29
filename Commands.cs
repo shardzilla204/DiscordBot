@@ -11,7 +11,7 @@ public enum KamenRider
     Ryuki,
     Faiz,
     Blade,
-    Hikibi,
+    Hibiki,
     Kabuto,
     DenO,
     Kiva,
@@ -32,7 +32,9 @@ public enum KamenRider
     Geats,
     Gotchard,
     Gavv,
-    Zeztz
+    Zeztz,
+    Myth,
+    KamenRider
 }
 
 public enum SuperSentai
@@ -54,7 +56,7 @@ public enum SuperSentai
     Abaranger,
     Dekaranger,
     Magiranger,
-    Boukender,
+    Boukenger,
     Gekiranger,
     GoOnger,
     Shinkenger,
@@ -97,23 +99,27 @@ public enum Ultraman
     Trigger,
     Decker,
     Blazar,
-    Arc
+    Arc,
+    ReturnOfUltraman,
+    Omega
 }
 
 public class Commands
 {
     private static string _SuitNameKey = "SuitName";
     private static string _ImageUrlKey = "ImageUrl";
+    private static string _FirstAppearanceKey = "FirstAppearance";
 
-    private static Enum _Show = KamenRider.ZeroOne;
-    private static string _Number = "61";
+    private static Enum _Show = SuperSentai.Zyuohger;
+    private static string _Number = "377";
     private static List<Dictionary<string, string>> _Suits = new List<Dictionary<string, string>>()
     {
         new Dictionary<string, string>()
         {
-            { _SuitNameKey, "Kamen Rider Zero-Two" },
-            { _ImageUrlKey, "https://static.wikia.nocookie.net/kamenrider/images/b/b5/KR01-Zero-Two.png/revision/latest?cb=20200726003855" },
-        }
+            { _SuitNameKey, "" },
+            { _ImageUrlKey, "" },
+            // { _FirstAppearanceKey, "" },
+        },
     };
 
     [Command("suit")]
@@ -122,16 +128,17 @@ public class Commands
         DiscordMessage discordMessage = context.Message;
         await context.Channel.DeleteMessageAsync(discordMessage);
 
-        for (int index = 0; index < _Suits.Count; index++)
+        for (int i = 0; i < _Suits.Count; i++)
         {
-            string letter = _Suits.Count > 1 ? GetLetter(index) : "";
+            string letter = _Suits.Count > 1 ? GetLetter(i) : "";
             string number = $"{_Number}{letter}";
             
-            Dictionary<string, string> suitDictionary = _Suits[index];
+            Dictionary<string, string> suitDictionary = _Suits[i];
             string suitName = suitDictionary[_SuitNameKey];
             string imageUrl = suitDictionary[_ImageUrlKey];
+            string firstAppearance = suitDictionary.ContainsKey(_FirstAppearanceKey) ? suitDictionary[_FirstAppearanceKey] : "";
 
-            DiscordMessageBuilder? suitMessageBuilder = GetSuitMessageBuilder(number, suitName, imageUrl);
+            DiscordMessageBuilder? suitMessageBuilder = GetSuitMessageBuilder(number, suitName, imageUrl, firstAppearance);
             if (suitMessageBuilder == null) return;
 
             DiscordClient discordClient = context.Client;
@@ -142,7 +149,7 @@ public class Commands
         }
     }
 
-    private static string GetLetter(int index) => index switch
+    private static string GetLetter(int i) => i switch
     {
         0 => "a",
         1 => "b",
@@ -173,9 +180,9 @@ public class Commands
         _ => ""
     };
 
-    private static DiscordMessageBuilder? GetSuitMessageBuilder(string number, string suitName, string imageUrl)
+    private static DiscordMessageBuilder? GetSuitMessageBuilder(string number, string suitName, string imageUrl, string firstAppearance)
     {
-        DiscordEmbedBuilder? suitEmbedBuilder = GetSuitEmbedBuilder(number, suitName, imageUrl);
+        DiscordEmbedBuilder? suitEmbedBuilder = GetSuitEmbedBuilder(number, suitName, imageUrl, firstAppearance);
 
         if (suitEmbedBuilder == null) return null;
 
@@ -185,9 +192,10 @@ public class Commands
         return suitMessageBuilder;
     }
 
-    private static DiscordEmbedBuilder? GetSuitEmbedBuilder(string number, string suitName, string imageUrl)
+    private static DiscordEmbedBuilder? GetSuitEmbedBuilder(string number, string suitName, string imageUrl, string firstAppearance)
     {
         ShowInfo? showInfo = GetShowInfo();
+        firstAppearance = string.IsNullOrEmpty(firstAppearance) ? showInfo.Name : firstAppearance;
         if (showInfo == null) return null;
 
         DiscordEmbedBuilder discordEmbedBuilder = new DiscordEmbedBuilder()
@@ -199,10 +207,12 @@ public class Commands
         };
         discordEmbedBuilder.WithThumbnail(showInfo.Thumbnail);
         discordEmbedBuilder.AddField("Rating Scale", "1 - Absolute Shit\n10 - Very Exquisite");
-        discordEmbedBuilder.AddField(showInfo.Name, suitName);
+        discordEmbedBuilder.AddField(firstAppearance, suitName);
+        // discordEmbedBuilder.
         discordEmbedBuilder.Build();
         return discordEmbedBuilder;
     }
+    // ⭐
 
     private static async Task SetRatingButtons(DiscordMessage suitMessage)
     {
@@ -227,7 +237,11 @@ public class Commands
 
             if (hasShowInfo)
             {
-                ShowInfo showInfo = dictionary[_Show.ToString()];
+                string showName = dictionary[_Show.ToString()].Name;
+                string showThumbnail = dictionary[_Show.ToString()].Thumbnail;
+                string firstAppearance = dictionary.ContainsKey(_FirstAppearanceKey) ? dictionary[_Show.ToString()].FirstAppearance : showName;
+
+                ShowInfo showInfo = new ShowInfo(showName, showThumbnail, firstAppearance);
                 return showInfo;
             }
         }

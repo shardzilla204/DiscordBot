@@ -14,7 +14,7 @@
         "Name": "Kamen Rider Ryuki",
         "Thumbnail": "https://static.wikia.nocookie.net/kamenrider/images/5/54/Kamen_Rider_Ryuki_Logo.png/revision/latest/scale-to-width-down/267?cb=20180807133526"
     },
-    "555":
+    "Faiz":
     {
         "Name": "Kamen Rider 555 (Faiz)",
         "Thumbnail": "https://static.wikia.nocookie.net/kamenrider/images/3/37/Kamen_Rider_555_Logo.png/revision/latest/scale-to-width-down/1000?cb=20180807133612"
@@ -84,7 +84,7 @@
         "Name": "Kamen Rider Ghost",
         "Thumbnail": "https://static.wikia.nocookie.net/kamenrider/images/1/1e/Kamen_Rider_Ghost_Logo.png/revision/latest/scale-to-width-down/268?cb=20180807134740"
     },
-    "Ex-Aid": 
+    "ExAid": 
     {
         "Name": "Kamen Rider Ex-Aid",
         "Thumbnail": "https://static.wikia.nocookie.net/kamenrider/images/b/be/Kamen_Rider_Ex-Aid_Logo.png/revision/latest/scale-to-width-down/1000?cb=20180807134817"
@@ -133,5 +133,15 @@
     {
         "Name": "Kamen Rider Zeztz",
         "Thumbnail": "https://static.wikia.nocookie.net/kamenrider/images/e/e6/Kamen_Rider_Zeztz_Logo.png/revision/latest?cb=20250904012539"
+    },
+    "Myth": 
+    {
+        "Name": "Kamen Rider My-Th",
+        "Thumbnail": "https://static.wikia.nocookie.net/kamenrider/images/8/8a/Kamen_Rider_My-Th_Logo.png/revision/latest?cb=20260403063059"
+    },
+    "KamenRider":
+    {
+        "Name": "Kamen Rider",
+        "Thumbnail": "https://static.wikia.nocookie.net/kamenrider/images/2/25/Kamen_Rider_Logo.png/revision/latest?cb=20200613192227"
     }
 }

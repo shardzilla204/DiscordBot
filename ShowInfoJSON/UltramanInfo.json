@@ -2,27 +2,27 @@
     "Tiga": 
     {
         "Name": "Ultraman Tiga",
-        "Thumbnail": "https://static.wikia.nocookie.net/ultra/images/d/da/Ultraman_tiga_Logo.webp/revision/latest?cb=20230404115308"
+        "Thumbnail": "https://static.wikia.nocookie.net/logopedia/images/9/92/Ultraman_Tiga.png/revision/latest?cb=20240218180347"
     },
     "Dyna": 
     {
         "Name": "Ultraman Dyna",
-        "Thumbnail": "https://static.wikia.nocookie.net/ultra/images/0/03/Ultraman_dyna_logo.svg/revision/latest?cb=20230814171612"
+        "Thumbnail": "https://static.wikia.nocookie.net/logopedia/images/d/d8/Ultraman_Dyna.png/revision/latest?cb=20240326042919"
     },
     "Gaia": 
     {
         "Name": "Ultraman Gaia",
-        "Thumbnail": "https://static.wikia.nocookie.net/ultra/images/3/30/Logo_gaia.png/revision/latest?cb=20190723095701"
+        "Thumbnail": "https://static.wikia.nocookie.net/logopedia/images/6/65/Ultraman_Gaia.png/revision/latest?cb=20240326044625"
     },
     "Neos": 
     {
         "Name": "Ultraman Neos",
-        "Thumbnail": "https://static.wikia.nocookie.net/ultra/images/b/b9/Ultraman_neos_logo.png/revision/latest?cb=20230824201001"
+        "Thumbnail": "https://static.wikia.nocookie.net/logopedia/images/f/f5/Ultraman_Neos.png/revision/latest?cb=20240326050307"
     },
     "Cosmos": 
     {
         "Name": "Ultraman Cosmos",
-        "Thumbnail": "https://static.wikia.nocookie.net/ultra/images/2/20/Ultraman_cosmos_logo.svg/revision/latest?cb=20230814174040"
+        "Thumbnail": "https://static.wikia.nocookie.net/logopedia/images/4/41/Ultraman_Cosmos.png/revision/latest?cb=20240326050758"
     },
     "Nexus": 
     {
@@ -103,5 +103,10 @@
     {
         "Name": "Ultraman Omega",
         "Thumbnail": "https://static.wikia.nocookie.net/ultra/images/9/90/Omega_Japanese_logo.webp/revision/latest?cb=20250423232046"
+    },
+    "ReturnOfUltraman":
+    {
+        "Name": "Return of Ultraman",
+        "Thumbnail": "https://static.wikia.nocookie.net/ultra/images/c/c5/Return_of_ultraman_logo.png/revision/latest?cb=20230823170412"
     }
 }
